@@ -1,4 +1,4 @@
-#hello, Word!
+#hello, World!
 
 I study in Netology
 
